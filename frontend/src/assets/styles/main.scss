@@ -1,0 +1,518 @@
+/**
+ * Smart Agriculture - Main Styles
+ * 有机科技风格全局样式
+ */
+
+// Import design system
+@import 'variables';
+
+// ==================== Google Fonts ====================
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+// ==================== CSS Reset ====================
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: $font-sans;
+  font-size: $text-base;
+  line-height: $leading-normal;
+  color: $color-neutral-900;
+  background-color: $color-neutral-50;
+  min-height: 100vh;
+}
+
+// ==================== Typography ====================
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-display;
+  font-weight: $font-semibold;
+  line-height: $leading-tight;
+  color: $color-neutral-900;
+}
+
+h1 { font-size: $text-4xl; }
+h2 { font-size: $text-3xl; }
+h3 { font-size: $text-2xl; }
+h4 { font-size: $text-xl; }
+h5 { font-size: $text-lg; }
+h6 { font-size: $text-base; }
+
+p {
+  color: $color-neutral-600;
+  line-height: $leading-relaxed;
+}
+
+a {
+  color: $color-primary-500;
+  text-decoration: none;
+  transition: color $transition-fast;
+
+  &:hover {
+    color: $color-primary-600;
+  }
+}
+
+ul, ol {
+  list-style: none;
+}
+
+// ==================== Scrollbar ====================
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: $color-neutral-100;
+  border-radius: $radius-full;
+}
+
+::-webkit-scrollbar-thumb {
+  background: $color-neutral-400;
+  border-radius: $radius-full;
+
+  &:hover {
+    background: $color-neutral-500;
+  }
+}
+
+// ==================== Selection ====================
+
+::selection {
+  background: $color-primary-200;
+  color: $color-primary-900;
+}
+
+// ==================== Focus Styles ====================
+
+:focus-visible {
+  outline: 2px solid $color-primary-400;
+  outline-offset: 2px;
+}
+
+// ==================== Utility Classes ====================
+
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.font-display { font-family: $font-display; }
+.font-mono { font-family: $font-mono; }
+
+.text-primary { color: $color-primary-500; }
+.text-accent { color: $color-accent-500; }
+.text-muted { color: $color-neutral-500; }
+
+.flex { display: flex; }
+.flex-center { @include flex-center; }
+.flex-between { @include flex-between; }
+.flex-column { @include flex-column; }
+.flex-1 { flex: 1; }
+
+.gap-1 { gap: $space-1; }
+.gap-2 { gap: $space-2; }
+.gap-3 { gap: $space-3; }
+.gap-4 { gap: $space-4; }
+.gap-6 { gap: $space-6; }
+.gap-8 { gap: $space-8; }
+
+.mt-2 { margin-top: $space-2; }
+.mt-4 { margin-top: $space-4; }
+.mt-6 { margin-top: $space-6; }
+.mt-8 { margin-top: $space-8; }
+.mt-10 { margin-top: 10px; }
+.mt-20 { margin-top: 20px; }
+.mb-2 { margin-bottom: $space-2; }
+.mb-4 { margin-bottom: $space-4; }
+.mb-6 { margin-bottom: $space-6; }
+.mb-8 { margin-bottom: $space-8; }
+.mb-10 { margin-bottom: 10px; }
+.mb-20 { margin-bottom: 20px; }
+.p-4 { padding: $space-4; }
+.p-6 { padding: $space-6; }
+.p-8 { padding: $space-8; }
+.p-10 { padding: 10px; }
+.p-20 { padding: 20px; }
+
+.w-full { width: 100%; }
+.h-full { height: 100%; }
+
+.rounded-lg { border-radius: $radius-lg; }
+.rounded-xl { border-radius: $radius-xl; }
+.rounded-2xl { border-radius: $radius-2xl; }
+
+.shadow-md { box-shadow: $shadow-md; }
+.shadow-lg { box-shadow: $shadow-lg; }
+.shadow-xl { box-shadow: $shadow-xl; }
+
+// ==================== Animations ====================
+
+@include keyframes(fade-in) {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@include keyframes(slide-up) {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@include keyframes(scale-in) {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@include keyframes(pulse-glow) {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba($color-primary-500, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 20px 4px rgba($color-primary-500, 0.2);
+  }
+}
+
+@include keyframes(float) {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@include keyframes(shimmer) {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.4s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.5s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scale-in 0.3s ease-out forwards;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+// Staggered animations
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+.stagger-4 { animation-delay: 0.4s; }
+.stagger-5 { animation-delay: 0.5s; }
+
+// ==================== Element Plus Overrides ====================
+
+// Primary button
+.el-button--primary {
+  --el-button-bg-color: #{$color-primary-500};
+  --el-button-border-color: #{$color-primary-500};
+  --el-button-hover-bg-color: #{$color-primary-600};
+  --el-button-hover-border-color: #{$color-primary-600};
+  --el-button-active-bg-color: #{$color-primary-700};
+  --el-button-active-border-color: #{$color-primary-700};
+}
+
+// Success button
+.el-button--success {
+  --el-button-bg-color: #{$color-success};
+  --el-button-border-color: #{$color-success};
+}
+
+// Warning button
+.el-button--warning {
+  --el-button-bg-color: #{$color-warning};
+  --el-button-border-color: #{$color-warning};
+  --el-button-text-color: #{$color-neutral-900};
+}
+
+// Danger button
+.el-button--danger {
+  --el-button-bg-color: #{$color-danger};
+  --el-button-border-color: #{$color-danger};
+}
+
+// Tags
+.el-tag--success {
+  --el-tag-bg-color: #{$color-success-light};
+  --el-tag-border-color: #{$color-success-light};
+  --el-tag-text-color: #{$color-success};
+}
+
+.el-tag--warning {
+  --el-tag-bg-color: #{$color-warning-light};
+  --el-tag-border-color: #{$color-warning-light};
+  --el-tag-text-color: darken($color-warning, 20%);
+}
+
+.el-tag--danger {
+  --el-tag-bg-color: #{$color-danger-light};
+  --el-tag-border-color: #{$color-danger-light};
+  --el-tag-text-color: #{$color-danger};
+}
+
+.el-tag--info {
+  --el-tag-bg-color: #{$color-info-light};
+  --el-tag-border-color: #{$color-info-light};
+  --el-tag-text-color: #{$color-info};
+}
+
+// Cards
+.el-card {
+  border-radius: $card-radius;
+  border: 1px solid $card-border;
+  box-shadow: $card-shadow;
+  transition: all $transition-base;
+
+  &:hover {
+    box-shadow: $shadow-lg;
+  }
+}
+
+// Menu (sidebar)
+.el-menu {
+  border-right: none !important;
+}
+
+// Table
+.el-table {
+  --el-table-border-color: #{$color-neutral-200};
+  --el-table-header-bg-color: #{$color-neutral-50};
+  --el-table-row-hover-bg-color: #{$color-primary-50};
+
+  th.el-table__cell {
+    font-weight: $font-semibold;
+    color: $color-neutral-700;
+  }
+}
+
+// Form
+.el-input__wrapper,
+.el-select__wrapper,
+.el-textarea__inner {
+  border-radius: $radius-md !important;
+  transition: all $transition-fast;
+
+  &:hover {
+    box-shadow: 0 0 0 1px $color-primary-300;
+  }
+
+  &.is-focus,
+  &:focus {
+    box-shadow: 0 0 0 2px $color-primary-200 !important;
+  }
+}
+
+// Pagination
+.el-pagination {
+  --el-pagination-button-bg-color: #{$color-neutral-50};
+  --el-pagination-hover-color: #{$color-primary-500};
+}
+
+// Dialog
+.el-dialog {
+  border-radius: $radius-xl;
+  overflow: hidden;
+}
+
+// Message
+.el-message {
+  border-radius: $radius-lg;
+}
+
+// Notification
+.el-notification {
+  border-radius: $radius-lg;
+  border-left: 4px solid $color-primary-500;
+}
+
+// ==================== Custom Components ====================
+
+// Gradient heading
+.heading-gradient {
+  @include gradient-text($gradient-nature);
+}
+
+// Glass card
+.glass-card {
+  @include glass-effect;
+  border-radius: $radius-xl;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+// Glow effect
+.glow-primary {
+  box-shadow: $shadow-glow;
+}
+
+.glow-accent {
+  box-shadow: $shadow-glow-accent;
+}
+
+// Status indicator
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: $radius-full;
+  display: inline-block;
+  margin-right: $space-2;
+
+  &.online {
+    background: $color-success;
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+
+  &.offline {
+    background: $color-neutral-400;
+  }
+
+  &.warning {
+    background: $color-warning;
+  }
+
+  &.danger {
+    background: $color-danger;
+  }
+}
+
+// Loading skeleton
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    $color-neutral-100 25%,
+    $color-neutral-50 50%,
+    $color-neutral-100 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  border-radius: $radius-md;
+}
+
+// Divider with text
+.divider-text {
+  display: flex;
+  align-items: center;
+  gap: $space-4;
+  color: $color-neutral-400;
+  font-size: $text-sm;
+
+  &::before,
+  &::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: $color-neutral-200;
+  }
+}
+
+// Page container
+.page-container {
+  animation: fade-in 0.4s ease-out;
+}
+
+// Card hover lift effect
+.card-hover-lift {
+  transition: all $transition-base;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: $shadow-xl;
+  }
+}
+
+// Icon button circle
+.icon-btn-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: $radius-full;
+  @include flex-center;
+  background: $color-neutral-100;
+  color: $color-neutral-600;
+  border: none;
+  cursor: pointer;
+  transition: all $transition-fast;
+
+  &:hover {
+    background: $color-primary-100;
+    color: $color-primary-600;
+  }
+}
+
+// Stat value highlight
+.stat-value-highlight {
+  font-family: $font-display;
+  font-size: $text-3xl;
+  font-weight: $font-bold;
+  @include gradient-text($gradient-primary);
+}
+
+// Tag with icon
+.tag-with-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-1;
+  padding: $space-1 $space-3;
+  border-radius: $radius-full;
+  font-size: $text-sm;
+  font-weight: $font-medium;
+}
+
+// ==================== Print Styles ====================
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}

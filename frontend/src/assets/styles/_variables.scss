@@ -1,0 +1,347 @@
+/**
+ * Smart Agriculture Design System
+ * 有机科技风格 - 融合自然与现代科技
+ *
+ * Design Philosophy:
+ * - Earth tones + tech accents
+ * - Organic shapes with clean layouts
+ * - Nature-inspired gradients
+ * - Growth and vitality as visual themes
+ */
+
+// ==================== Colors ====================
+
+// Primary - Deep Forest (主色调 - 森林绿)
+$color-primary-900: #0d2818;
+$color-primary-800: #1a4731;
+$color-primary-700: #25633f;
+$color-primary-600: #2d7a4c;
+$color-primary-500: #359658;
+$color-primary-400: #4db068;
+$color-primary-300: #70c684;
+$color-primary-200: #a3dba5;
+$color-primary-100: #d4eed5;
+$color-primary-50: #edf7ee;
+
+// Accent - Golden Wheat (强调色 - 金色麦穗)
+$color-accent-900: #5c4206;
+$color-accent-800: #7d5b0a;
+$color-accent-700: #9e740e;
+$color-accent-600: #bf8d13;
+$color-accent-500: #e0a718;
+$color-accent-400: #e8b944;
+$color-accent-300: #efca70;
+$color-accent-200: #f5dea0;
+$color-accent-100: #faf0d0;
+$color-accent-50: #fdf8eb;
+
+// Sky - Open Field Blue (天空色 - 蓝天)
+$color-sky-900: #0c1929;
+$color-sky-800: #152d4d;
+$color-sky-700: #1e4171;
+$color-sky-600: #275595;
+$color-sky-500: #3069b9;
+$color-sky-400: #5686c8;
+$color-sky-300: #7ca3d7;
+$color-sky-200: #a8c4e6;
+$color-sky-100: #d4e2f3;
+$color-sky-50: #eef3fa;
+
+// Earth - Soil Brown (土壤色 - 大地棕)
+$color-earth-900: #2a1f14;
+$color-earth-800: #4a3623;
+$color-earth-700: #6a4d32;
+$color-earth-600: #8a6441;
+$color-earth-500: #aa7b50;
+$color-earth-400: #bf9570;
+$color-earth-300: #d4af90;
+$color-earth-200: #e7cbb5;
+$color-earth-100: #f4e5d9;
+$color-earth-50: #faf2eb;
+
+// Status Colors (状态色)
+$color-success: #359658;
+$color-success-light: #d4eed5;
+$color-warning: #e0a718;
+$color-warning-light: #faf0d0;
+$color-danger: #d94545;
+$color-danger-light: #fce8e8;
+$color-info: #3069b9;
+$color-info-light: #d4e2f3;
+
+// Neutrals (中性色)
+$color-neutral-950: #0a0f0d;
+$color-neutral-900: #141a16;
+$color-neutral-800: #242d27;
+$color-neutral-700: #344038;
+$color-neutral-600: #445349;
+$color-neutral-500: #65756a;
+$color-neutral-400: #8a978e;
+$color-neutral-300: #aeb9b1;
+$color-neutral-200: #d3dbd6;
+$color-neutral-100: #e9edeb;
+$color-neutral-50: #f5f7f6;
+
+// Background Gradients (背景渐变)
+$gradient-primary: linear-gradient(135deg, $color-primary-600 0%, $color-primary-800 100%);
+$gradient-golden-hour: linear-gradient(135deg, $color-accent-400 0%, $color-accent-600 50%, $color-primary-500 100%);
+$gradient-dawn: linear-gradient(180deg, $color-sky-400 0%, $color-accent-300 50%, $color-accent-400 100%);
+$gradient-forest: linear-gradient(180deg, $color-primary-700 0%, $color-primary-900 100%);
+$gradient-earth: linear-gradient(180deg, $color-earth-100 0%, $color-earth-50 100%);
+$gradient-nature: linear-gradient(135deg, $color-primary-500 0%, $color-sky-500 100%);
+
+// ==================== Typography ====================
+
+// Font Families
+$font-display: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+$font-sans: 'DM Sans', 'PingFang SC', 'Noto Sans SC', -apple-system, sans-serif;
+$font-mono: 'JetBrains Mono', 'Source Code Pro', monospace;
+
+// Font Sizes
+$text-xs: 0.75rem;      // 12px
+$text-sm: 0.875rem;     // 14px
+$text-base: 1rem;       // 16px
+$text-lg: 1.125rem;     // 18px
+$text-xl: 1.25rem;      // 20px
+$text-2xl: 1.5rem;      // 24px
+$text-3xl: 1.875rem;    // 30px
+$text-4xl: 2.25rem;     // 36px
+$text-5xl: 3rem;        // 48px
+
+// Font Weights
+$font-normal: 400;
+$font-medium: 500;
+$font-semibold: 600;
+$font-bold: 700;
+
+// Line Heights
+$leading-tight: 1.25;
+$leading-normal: 1.5;
+$leading-relaxed: 1.625;
+$leading-loose: 2;
+
+// ==================== Spacing ====================
+
+$space-0: 0;
+$space-1: 0.25rem;      // 4px
+$space-2: 0.5rem;       // 8px
+$space-3: 0.75rem;      // 12px
+$space-4: 1rem;         // 16px
+$space-5: 1.25rem;      // 20px
+$space-6: 1.5rem;       // 24px
+$space-8: 2rem;         // 32px
+$space-10: 2.5rem;      // 40px
+$space-12: 3rem;        // 48px
+$space-16: 4rem;        // 64px
+$space-20: 5rem;        // 80px
+$space-24: 6rem;        // 96px
+
+// ==================== Borders & Radius ====================
+
+$border-width: 1px;
+$border-color: $color-neutral-200;
+$border-color-dark: $color-neutral-700;
+
+$radius-sm: 0.375rem;   // 6px
+$radius-md: 0.5rem;     // 8px
+$radius-lg: 0.75rem;    // 12px
+$radius-xl: 1rem;       // 16px
+$radius-2xl: 1.5rem;    // 24px
+$radius-full: 9999px;
+
+// ==================== Shadows ====================
+
+$shadow-sm: 0 1px 2px 0 rgba(45, 122, 76, 0.05);
+$shadow-md: 0 4px 6px -1px rgba(45, 122, 76, 0.08), 0 2px 4px -2px rgba(45, 122, 76, 0.05);
+$shadow-lg: 0 10px 15px -3px rgba(45, 122, 76, 0.1), 0 4px 6px -4px rgba(45, 122, 76, 0.08);
+$shadow-xl: 0 20px 25px -5px rgba(45, 122, 76, 0.12), 0 8px 10px -6px rgba(45, 122, 76, 0.1);
+$shadow-2xl: 0 25px 50px -12px rgba(45, 122, 76, 0.25);
+$shadow-glow: 0 0 20px rgba(53, 150, 88, 0.3);
+$shadow-glow-accent: 0 0 20px rgba(224, 167, 24, 0.3);
+
+// ==================== Transitions ====================
+
+$transition-fast: 150ms ease;
+$transition-base: 250ms ease;
+$transition-slow: 350ms ease;
+$transition-spring: 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+// ==================== Z-Index ====================
+
+$z-dropdown: 1000;
+$z-sticky: 1020;
+$z-fixed: 1030;
+$z-modal-backdrop: 1040;
+$z-modal: 1050;
+$z-popover: 1060;
+$z-tooltip: 1070;
+$z-toast: 1080;
+
+// ==================== Component Variables ====================
+
+// Sidebar
+$sidebar-width: 260px;
+$sidebar-collapsed-width: 72px;
+$sidebar-bg: $color-primary-900;
+$sidebar-bg-hover: $color-primary-800;
+$sidebar-text: $color-neutral-200;
+$sidebar-text-active: $color-accent-400;
+
+// Header
+$header-height: 64px;
+$header-bg: rgba(255, 255, 255, 0.95);
+$header-border: $color-neutral-200;
+
+// Card
+$card-bg: #ffffff;
+$card-border: $color-neutral-100;
+$card-shadow: $shadow-md;
+$card-radius: $radius-xl;
+
+// ==================== Mixins ====================
+
+// Flexbox shortcuts
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+// Glass effect
+@mixin glass-effect {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+@mixin glass-dark {
+  background: rgba(20, 26, 22, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+// Gradient text
+@mixin gradient-text($gradient) {
+  background: $gradient;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+// Card styles
+@mixin card-base {
+  background: $card-bg;
+  border-radius: $card-radius;
+  border: 1px solid $card-border;
+  box-shadow: $card-shadow;
+  transition: all $transition-base;
+
+  &:hover {
+    box-shadow: $shadow-lg;
+    transform: translateY(-2px);
+  }
+}
+
+// Stat card with icon
+@mixin stat-card($bg-color, $icon-color) {
+  .stat-icon {
+    background: linear-gradient(135deg, $icon-color 0%, darken($icon-color, 15%) 100%);
+    border-radius: $radius-lg;
+    box-shadow: 0 8px 16px rgba($icon-color, 0.25);
+  }
+}
+
+// Truncate text
+@mixin truncate($lines: 1) {
+  @if $lines == 1 {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  } @else {
+    display: -webkit-box;
+    -webkit-line-clamp: $lines;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+// Smooth scrollbar
+@mixin custom-scrollbar {
+  &::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: $color-neutral-100;
+    border-radius: $radius-full;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: $color-neutral-400;
+    border-radius: $radius-full;
+
+    &:hover {
+      background: $color-neutral-500;
+    }
+  }
+}
+
+// Animation keyframes
+@mixin keyframes($name) {
+  @keyframes #{$name} {
+    @content;
+  }
+}
+
+// Responsive breakpoints
+$breakpoint-sm: 640px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1280px;
+$breakpoint-2xl: 1536px;
+
+@mixin respond-to($breakpoint) {
+  @if $breakpoint == sm {
+    @media (min-width: $breakpoint-sm) { @content; }
+  } @else if $breakpoint == md {
+    @media (min-width: $breakpoint-md) { @content; }
+  } @else if $breakpoint == lg {
+    @media (min-width: $breakpoint-lg) { @content; }
+  } @else if $breakpoint == xl {
+    @media (min-width: $breakpoint-xl) { @content; }
+  } @else if $breakpoint == 2xl {
+    @media (min-width: $breakpoint-2xl) { @content; }
+  }
+}
+
+// ==================== Utility Classes ====================
+
+// These will be available globally
+:root {
+  // CSS Custom Properties for JS access
+  --color-primary: #{$color-primary-500};
+  --color-primary-dark: #{$color-primary-700};
+  --color-accent: #{$color-accent-500};
+  --color-success: #{$color-success};
+  --color-warning: #{$color-warning};
+  --color-danger: #{$color-danger};
+  --color-info: #{$color-info};
+
+  --gradient-primary: #{$gradient-primary};
+  --gradient-nature: #{$gradient-nature};
+
+  --shadow-glow: #{$shadow-glow};
+  --shadow-glow-accent: #{$shadow-glow-accent};
+}
