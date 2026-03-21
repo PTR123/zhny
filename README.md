@@ -73,7 +73,7 @@ smartagriculture/
 
 1. 克隆项目
 ```bash
-git clone <repository-url>
+git clone https://www.github.com/PTR123/zhny
 cd smartagriculture
 ```
 
